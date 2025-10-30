@@ -239,3 +239,20 @@ then
 	# start last (wait for possible icm20948 passthrough mode)
 	ak09916 -X -q start
 fi
+
+# --- Auto start TFmini I2C rangefinders ---
+
+if param compare SENS_TFM1_CFG 1
+then
+    tfmini_i2c1 start -b 2 -a 0x10
+fi
+
+if param compare SENS_TFM2_CFG 1
+then
+    tfmini_i2c2 start -b 2 -a 0x11
+fi
+
+if param compare SENS_TFM3_CFG 1
+then
+    tfmini_i2c3 start -b 2 -a 0x12
+fi
