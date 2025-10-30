@@ -1,0 +1,6 @@
+menu "Distance Sensor"
+config DRIVERS_DISTANCE_SENSOR_TFMINI_I2C
+    bool "Benewake TFmini I2C"
+    default n
+endmenu
+
