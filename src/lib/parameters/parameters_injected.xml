@@ -195,4 +195,42 @@
       <max>1000000</max>
     </parameter>
   </group>
+    <group name="TFmini Sensors">
+    <parameter name="SENS_EN_TFMINI1" default="0" type="INT32">
+      <short_desc>Enable TFmini I2C1 (Front)</short_desc>
+      <long_desc>Enable or disable the TFmini I2C1 sensor. 0 = Disabled, 1 = Enabled.</long_desc>
+      <reboot_required>true</reboot_required>
+      <min>0</min>
+      <max>1</max>
+      <values>
+        <value code="0">Disabled</value>
+        <value code="1">Enabled</value>
+      </values>
+    </parameter>
+
+    <parameter name="SENS_EN_TFMINI2" default="0" type="INT32">
+      <short_desc>Enable TFmini I2C2 (Left)</short_desc>
+      <long_desc>Enable or disable the TFmini I2C2 sensor. 0 = Disabled, 1 = Enabled.</long_desc>
+      <reboot_required>true</reboot_required>
+      <min>0</min>
+      <max>1</max>
+      <values>
+        <value code="0">Disabled</value>
+        <value code="1">Enabled</value>
+      </values>
+    </parameter>
+
+    <parameter name="SENS_EN_TFMINI3" default="0" type="INT32">
+      <short_desc>Enable TFmini I2C3 (Right)</short_desc>
+      <long_desc>Enable or disable the TFmini I2C3 sensor. 0 = Disabled, 1 = Enabled.</long_desc>
+      <reboot_required>true</reboot_required>
+      <min>0</min>
+      <max>1</max>
+      <values>
+        <value code="0">Disabled</value>
+        <value code="1">Enabled</value>
+      </values>
+    </parameter>
+  </group>
 </parameters>
+

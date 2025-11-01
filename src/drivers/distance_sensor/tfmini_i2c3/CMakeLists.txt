@@ -5,5 +5,7 @@ px4_add_module(
   SRCS
     TFMini_I2C.cpp
     tfmini_i2c_main.cpp
+	DEPENDS
+		px4_work_queue
 )
 
